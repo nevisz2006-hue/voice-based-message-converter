@@ -1,0 +1,5 @@
+{
+  "name": "VoxConvert",
+  "description": "A cross-platform voice-to-text message converter powered by Gemini AI. Record your voice, refine the message with AI, and convert it to text or speech.",
+  "requestFramePermissions": ["microphone"]
+}
